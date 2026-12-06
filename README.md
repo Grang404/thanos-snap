@@ -7,6 +7,8 @@ Turn an image into dust and save it as an animated GIF, in the style of a Thanos
 ```bash
 git clone https://github.com/Grang404/thanos-snap.git
 xdg-open thanos-snap/index.html
+
+# or open the folder and manually open with browser
 ```
 
 Or download the ZIP (**Code > Download ZIP**), extract it, and open `index.html` in any browser.
